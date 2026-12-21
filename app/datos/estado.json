@@ -1,40 +1,40 @@
 {
- "actualizado": "2026-12-14T22:29+00:00",
- "fecha_mercado": "2026-12-14",
+ "actualizado": "2026-12-21T12:56+00:00",
+ "fecha_mercado": "2026-12-18",
  "valoracion_completa": "2026-10-10",
  "empresas": {
   "AAPL": {
-   "cotizacion": 332.67,
+   "cotizacion": 337.76,
    "consenso": "pendiente_valoracion_completa",
    "proximos_resultados": "2027-01-28"
   },
   "MSFT": {
-   "cotizacion": 428.19,
+   "cotizacion": 452.15,
    "consenso": "pendiente_valoracion_completa",
    "proximos_resultados": "2027-01-27"
   },
   "NVDA": {
-   "cotizacion": 123.62,
+   "cotizacion": 141.22,
    "consenso": "pendiente_valoracion_completa",
    "proximos_resultados": "2027-02-24"
   },
   "GOOGL": {
-   "cotizacion": 266.59,
+   "cotizacion": 282.49,
    "consenso": "pendiente_valoracion_completa",
    "proximos_resultados": "2027-02-03"
   },
   "AMZN": {
-   "cotizacion": 253.28,
+   "cotizacion": 264.38,
    "consenso": "pendiente_valoracion_completa",
    "proximos_resultados": "2027-02-04"
   },
   "META": {
-   "cotizacion": 659.14,
+   "cotizacion": 712.46,
    "consenso": "pendiente_valoracion_completa",
    "proximos_resultados": "2027-01-27"
   },
   "TSLA": {
-   "cotizacion": 362.57,
+   "cotizacion": 393.33,
    "consenso": "pendiente_valoracion_completa",
    "proximos_resultados": "2027-01-27"
   }
